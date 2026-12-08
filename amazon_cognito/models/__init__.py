@@ -1,0 +1,1721 @@
+from . import enums
+from .access_denied_exception import AccessDeniedException, AccessDeniedExceptionDict
+from .access_denied_exception_error import AccessDeniedExceptionError, AccessDeniedExceptionErrorDict
+from .account_recovery_setting_type import AccountRecoverySettingType, AccountRecoverySettingTypeDict
+from .account_takeover_action_type import AccountTakeoverActionType, AccountTakeoverActionTypeDict
+from .account_takeover_actions_type import AccountTakeoverActionsType, AccountTakeoverActionsTypeDict
+from .account_takeover_risk_configuration_type import (
+    AccountTakeoverRiskConfigurationType,
+    AccountTakeoverRiskConfigurationTypeDict,
+)
+from .acr_level_config_type import AcrLevelConfigType, AcrLevelConfigTypeDict
+from .add_custom_attributes_request import AddCustomAttributesRequest, AddCustomAttributesRequestDict
+from .add_user_pool_client_secret_request import AddUserPoolClientSecretRequest, AddUserPoolClientSecretRequestDict
+from .add_user_pool_client_secret_response import AddUserPoolClientSecretResponse, AddUserPoolClientSecretResponseDict
+from .admin_add_user_to_group_request import AdminAddUserToGroupRequest, AdminAddUserToGroupRequestDict
+from .admin_confirm_sign_up_request import AdminConfirmSignUpRequest, AdminConfirmSignUpRequestDict
+from .admin_create_user_config_type import AdminCreateUserConfigType, AdminCreateUserConfigTypeDict
+from .admin_create_user_request import AdminCreateUserRequest, AdminCreateUserRequestDict
+from .admin_create_user_response import AdminCreateUserResponse, AdminCreateUserResponseDict
+from .admin_delete_software_token_request import AdminDeleteSoftwareTokenRequest, AdminDeleteSoftwareTokenRequestDict
+from .admin_delete_user_attributes_request import AdminDeleteUserAttributesRequest, AdminDeleteUserAttributesRequestDict
+from .admin_delete_user_request import AdminDeleteUserRequest, AdminDeleteUserRequestDict
+from .admin_disable_provider_for_user_request import (
+    AdminDisableProviderForUserRequest,
+    AdminDisableProviderForUserRequestDict,
+)
+from .admin_disable_user_request import AdminDisableUserRequest, AdminDisableUserRequestDict
+from .admin_enable_user_request import AdminEnableUserRequest, AdminEnableUserRequestDict
+from .admin_forget_device_request import AdminForgetDeviceRequest, AdminForgetDeviceRequestDict
+from .admin_get_device_request import AdminGetDeviceRequest, AdminGetDeviceRequestDict
+from .admin_get_device_response import AdminGetDeviceResponse, AdminGetDeviceResponseDict
+from .admin_get_user_auth_factors_request import AdminGetUserAuthFactorsRequest, AdminGetUserAuthFactorsRequestDict
+from .admin_get_user_auth_factors_response import AdminGetUserAuthFactorsResponse, AdminGetUserAuthFactorsResponseDict
+from .admin_get_user_request import AdminGetUserRequest, AdminGetUserRequestDict
+from .admin_get_user_response import AdminGetUserResponse, AdminGetUserResponseDict
+from .admin_initiate_auth_request import AdminInitiateAuthRequest, AdminInitiateAuthRequestDict
+from .admin_initiate_auth_response import AdminInitiateAuthResponse, AdminInitiateAuthResponseDict
+from .admin_link_provider_for_user_request import AdminLinkProviderForUserRequest, AdminLinkProviderForUserRequestDict
+from .admin_list_devices_request import AdminListDevicesRequest, AdminListDevicesRequestDict
+from .admin_list_devices_response import AdminListDevicesResponse, AdminListDevicesResponseDict
+from .admin_list_groups_for_user_request import AdminListGroupsForUserRequest, AdminListGroupsForUserRequestDict
+from .admin_list_groups_for_user_response import AdminListGroupsForUserResponse, AdminListGroupsForUserResponseDict
+from .admin_list_user_auth_events_request import AdminListUserAuthEventsRequest, AdminListUserAuthEventsRequestDict
+from .admin_list_user_auth_events_response import AdminListUserAuthEventsResponse, AdminListUserAuthEventsResponseDict
+from .admin_list_user_sessions_request import AdminListUserSessionsRequest, AdminListUserSessionsRequestDict
+from .admin_list_user_sessions_response import AdminListUserSessionsResponse, AdminListUserSessionsResponseDict
+from .admin_remove_user_from_group_request import AdminRemoveUserFromGroupRequest, AdminRemoveUserFromGroupRequestDict
+from .admin_reset_user_password_request import AdminResetUserPasswordRequest, AdminResetUserPasswordRequestDict
+from .admin_respond_to_auth_challenge_request import (
+    AdminRespondToAuthChallengeRequest,
+    AdminRespondToAuthChallengeRequestDict,
+)
+from .admin_respond_to_auth_challenge_response import (
+    AdminRespondToAuthChallengeResponse,
+    AdminRespondToAuthChallengeResponseDict,
+)
+from .admin_revoke_user_session_request import AdminRevokeUserSessionRequest, AdminRevokeUserSessionRequestDict
+from .admin_set_user_mfa_preference_request import (
+    AdminSetUserMfaPreferenceRequest,
+    AdminSetUserMfaPreferenceRequestDict,
+)
+from .admin_set_user_password_request import AdminSetUserPasswordRequest, AdminSetUserPasswordRequestDict
+from .admin_set_user_settings_request import AdminSetUserSettingsRequest, AdminSetUserSettingsRequestDict
+from .admin_update_auth_event_feedback_request import (
+    AdminUpdateAuthEventFeedbackRequest,
+    AdminUpdateAuthEventFeedbackRequestDict,
+)
+from .admin_update_device_status_request import AdminUpdateDeviceStatusRequest, AdminUpdateDeviceStatusRequestDict
+from .admin_update_user_attributes_request import AdminUpdateUserAttributesRequest, AdminUpdateUserAttributesRequestDict
+from .admin_user_global_sign_out_request import AdminUserGlobalSignOutRequest, AdminUserGlobalSignOutRequestDict
+from .advanced_security_additional_flows_type import (
+    AdvancedSecurityAdditionalFlowsType,
+    AdvancedSecurityAdditionalFlowsTypeDict,
+)
+from .alias_exists_exception import AliasExistsException, AliasExistsExceptionDict
+from .alias_exists_exception_error import AliasExistsExceptionError, AliasExistsExceptionErrorDict
+from .already_streamed_exception import AlreadyStreamedException, AlreadyStreamedExceptionDict
+from .already_streamed_exception_error import AlreadyStreamedExceptionError, AlreadyStreamedExceptionErrorDict
+from .analytics_configuration_type import AnalyticsConfigurationType, AnalyticsConfigurationTypeDict
+from .analytics_metadata_type import AnalyticsMetadataType, AnalyticsMetadataTypeDict
+from .asset_type import AssetType, AssetTypeDict
+from .associate_software_token_request import AssociateSoftwareTokenRequest, AssociateSoftwareTokenRequestDict
+from .associate_software_token_response import AssociateSoftwareTokenResponse, AssociateSoftwareTokenResponseDict
+from .attribute_type import AttributeType, AttributeTypeDict
+from .auth_event_type import AuthEventType, AuthEventTypeDict
+from .authentication_result_type import AuthenticationResultType, AuthenticationResultTypeDict
+from .bulk_publish_response import BulkPublishResponse, BulkPublishResponseDict
+from .challenge_response_type import ChallengeResponseType, ChallengeResponseTypeDict
+from .change_password_request import ChangePasswordRequest, ChangePasswordRequestDict
+from .client_authentication_result_type import ClientAuthenticationResultType, ClientAuthenticationResultTypeDict
+from .client_secret_descriptor_type import ClientSecretDescriptorType, ClientSecretDescriptorTypeDict
+from .client_sso_session_config_type import ClientSsoSessionConfigType, ClientSsoSessionConfigTypeDict
+from .cloud_watch_logs_configuration_type import CloudWatchLogsConfigurationType, CloudWatchLogsConfigurationTypeDict
+from .code_delivery_details_type import CodeDeliveryDetailsType, CodeDeliveryDetailsTypeDict
+from .code_delivery_failure_exception import CodeDeliveryFailureException, CodeDeliveryFailureExceptionDict
+from .code_delivery_failure_exception_error import (
+    CodeDeliveryFailureExceptionError,
+    CodeDeliveryFailureExceptionErrorDict,
+)
+from .code_mismatch_exception import CodeMismatchException, CodeMismatchExceptionDict
+from .code_mismatch_exception_error import CodeMismatchExceptionError, CodeMismatchExceptionErrorDict
+from .cognito_identity_concurrent_modification_exception import (
+    CognitoIdentityConcurrentModificationException,
+    CognitoIdentityConcurrentModificationExceptionDict,
+)
+from .cognito_identity_concurrent_modification_exception_error import (
+    CognitoIdentityConcurrentModificationExceptionError,
+    CognitoIdentityConcurrentModificationExceptionErrorDict,
+)
+from .cognito_identity_internal_error_exception import (
+    CognitoIdentityInternalErrorException,
+    CognitoIdentityInternalErrorExceptionDict,
+)
+from .cognito_identity_internal_error_exception_error import (
+    CognitoIdentityInternalErrorExceptionError,
+    CognitoIdentityInternalErrorExceptionErrorDict,
+)
+from .cognito_identity_invalid_parameter_exception import (
+    CognitoIdentityInvalidParameterException,
+    CognitoIdentityInvalidParameterExceptionDict,
+)
+from .cognito_identity_invalid_parameter_exception_error import (
+    CognitoIdentityInvalidParameterExceptionError,
+    CognitoIdentityInvalidParameterExceptionErrorDict,
+)
+from .cognito_identity_not_authorized_exception import (
+    CognitoIdentityNotAuthorizedException,
+    CognitoIdentityNotAuthorizedExceptionDict,
+)
+from .cognito_identity_not_authorized_exception_error import (
+    CognitoIdentityNotAuthorizedExceptionError,
+    CognitoIdentityNotAuthorizedExceptionErrorDict,
+)
+from .cognito_identity_provider import CognitoIdentityProvider, CognitoIdentityProviderDict
+from .cognito_identity_resource_not_found_exception import (
+    CognitoIdentityResourceNotFoundException,
+    CognitoIdentityResourceNotFoundExceptionDict,
+)
+from .cognito_identity_resource_not_found_exception_error import (
+    CognitoIdentityResourceNotFoundExceptionError,
+    CognitoIdentityResourceNotFoundExceptionErrorDict,
+)
+from .cognito_identity_too_many_requests_exception import (
+    CognitoIdentityTooManyRequestsException,
+    CognitoIdentityTooManyRequestsExceptionDict,
+)
+from .cognito_identity_too_many_requests_exception_error import (
+    CognitoIdentityTooManyRequestsExceptionError,
+    CognitoIdentityTooManyRequestsExceptionErrorDict,
+)
+from .cognito_streams import CognitoStreams, CognitoStreamsDict
+from .cognito_sync_concurrent_modification_exception import (
+    CognitoSyncConcurrentModificationException,
+    CognitoSyncConcurrentModificationExceptionDict,
+)
+from .cognito_sync_concurrent_modification_exception_error import (
+    CognitoSyncConcurrentModificationExceptionError,
+    CognitoSyncConcurrentModificationExceptionErrorDict,
+)
+from .cognito_sync_internal_error_exception import (
+    CognitoSyncInternalErrorException,
+    CognitoSyncInternalErrorExceptionDict,
+)
+from .cognito_sync_internal_error_exception_error import (
+    CognitoSyncInternalErrorExceptionError,
+    CognitoSyncInternalErrorExceptionErrorDict,
+)
+from .cognito_sync_invalid_parameter_exception import (
+    CognitoSyncInvalidParameterException,
+    CognitoSyncInvalidParameterExceptionDict,
+)
+from .cognito_sync_invalid_parameter_exception_error import (
+    CognitoSyncInvalidParameterExceptionError,
+    CognitoSyncInvalidParameterExceptionErrorDict,
+)
+from .cognito_sync_not_authorized_exception import (
+    CognitoSyncNotAuthorizedException,
+    CognitoSyncNotAuthorizedExceptionDict,
+)
+from .cognito_sync_not_authorized_exception_error import (
+    CognitoSyncNotAuthorizedExceptionError,
+    CognitoSyncNotAuthorizedExceptionErrorDict,
+)
+from .cognito_sync_resource_conflict_exception import (
+    CognitoSyncResourceConflictException,
+    CognitoSyncResourceConflictExceptionDict,
+)
+from .cognito_sync_resource_conflict_exception_error import (
+    CognitoSyncResourceConflictExceptionError,
+    CognitoSyncResourceConflictExceptionErrorDict,
+)
+from .cognito_sync_resource_not_found_exception import (
+    CognitoSyncResourceNotFoundException,
+    CognitoSyncResourceNotFoundExceptionDict,
+)
+from .cognito_sync_resource_not_found_exception_error import (
+    CognitoSyncResourceNotFoundExceptionError,
+    CognitoSyncResourceNotFoundExceptionErrorDict,
+)
+from .cognito_sync_too_many_requests_exception import (
+    CognitoSyncTooManyRequestsException,
+    CognitoSyncTooManyRequestsExceptionDict,
+)
+from .cognito_sync_too_many_requests_exception_error import (
+    CognitoSyncTooManyRequestsExceptionError,
+    CognitoSyncTooManyRequestsExceptionErrorDict,
+)
+from .complete_web_authn_registration_request import (
+    CompleteWebAuthnRegistrationRequest,
+    CompleteWebAuthnRegistrationRequestDict,
+)
+from .compromised_credentials_actions_type import (
+    CompromisedCredentialsActionsType,
+    CompromisedCredentialsActionsTypeDict,
+)
+from .compromised_credentials_risk_configuration_type import (
+    CompromisedCredentialsRiskConfigurationType,
+    CompromisedCredentialsRiskConfigurationTypeDict,
+)
+from .concurrent_modification_exception import ConcurrentModificationException, ConcurrentModificationExceptionDict
+from .concurrent_modification_exception_error import (
+    ConcurrentModificationExceptionError,
+    ConcurrentModificationExceptionErrorDict,
+)
+from .confirm_device_request import ConfirmDeviceRequest, ConfirmDeviceRequestDict
+from .confirm_device_response import ConfirmDeviceResponse, ConfirmDeviceResponseDict
+from .confirm_forgot_password_request import ConfirmForgotPasswordRequest, ConfirmForgotPasswordRequestDict
+from .confirm_sign_up_request import ConfirmSignUpRequest, ConfirmSignUpRequestDict
+from .confirm_sign_up_response import ConfirmSignUpResponse, ConfirmSignUpResponseDict
+from .context_data_type import ContextDataType, ContextDataTypeDict
+from .create_group_request import CreateGroupRequest, CreateGroupRequestDict
+from .create_group_response import CreateGroupResponse, CreateGroupResponseDict
+from .create_identity_pool_input import CreateIdentityPoolInput, CreateIdentityPoolInputDict
+from .create_identity_provider_request import CreateIdentityProviderRequest, CreateIdentityProviderRequestDict
+from .create_identity_provider_response import CreateIdentityProviderResponse, CreateIdentityProviderResponseDict
+from .create_managed_login_branding_request import (
+    CreateManagedLoginBrandingRequest,
+    CreateManagedLoginBrandingRequestDict,
+)
+from .create_managed_login_branding_response import (
+    CreateManagedLoginBrandingResponse,
+    CreateManagedLoginBrandingResponseDict,
+)
+from .create_resource_server_request import CreateResourceServerRequest, CreateResourceServerRequestDict
+from .create_resource_server_response import CreateResourceServerResponse, CreateResourceServerResponseDict
+from .create_terms_request import CreateTermsRequest, CreateTermsRequestDict
+from .create_terms_response import CreateTermsResponse, CreateTermsResponseDict
+from .create_user_import_job_request import CreateUserImportJobRequest, CreateUserImportJobRequestDict
+from .create_user_import_job_response import CreateUserImportJobResponse, CreateUserImportJobResponseDict
+from .create_user_pool_client_request import CreateUserPoolClientRequest, CreateUserPoolClientRequestDict
+from .create_user_pool_client_response import CreateUserPoolClientResponse, CreateUserPoolClientResponseDict
+from .create_user_pool_domain_request import CreateUserPoolDomainRequest, CreateUserPoolDomainRequestDict
+from .create_user_pool_domain_response import CreateUserPoolDomainResponse, CreateUserPoolDomainResponseDict
+from .create_user_pool_replica_request import CreateUserPoolReplicaRequest, CreateUserPoolReplicaRequestDict
+from .create_user_pool_replica_response import CreateUserPoolReplicaResponse, CreateUserPoolReplicaResponseDict
+from .create_user_pool_request import CreateUserPoolRequest, CreateUserPoolRequestDict
+from .create_user_pool_response import CreateUserPoolResponse, CreateUserPoolResponseDict
+from .credentials import Credentials, CredentialsDict
+from .custom_domain_config_type import CustomDomainConfigType, CustomDomainConfigTypeDict
+from .custom_email_lambda_version_config_type import (
+    CustomEmailLambdaVersionConfigType,
+    CustomEmailLambdaVersionConfigTypeDict,
+)
+from .custom_sms_lambda_version_config_type import (
+    CustomSmsLambdaVersionConfigType,
+    CustomSmsLambdaVersionConfigTypeDict,
+)
+from .dataset import Dataset, DatasetDict
+from .delete_dataset_response import DeleteDatasetResponse, DeleteDatasetResponseDict
+from .delete_group_request import DeleteGroupRequest, DeleteGroupRequestDict
+from .delete_identities_input import DeleteIdentitiesInput, DeleteIdentitiesInputDict
+from .delete_identities_response import DeleteIdentitiesResponse, DeleteIdentitiesResponseDict
+from .delete_identity_pool_input import DeleteIdentityPoolInput, DeleteIdentityPoolInputDict
+from .delete_identity_provider_request import DeleteIdentityProviderRequest, DeleteIdentityProviderRequestDict
+from .delete_managed_login_branding_request import (
+    DeleteManagedLoginBrandingRequest,
+    DeleteManagedLoginBrandingRequestDict,
+)
+from .delete_resource_server_request import DeleteResourceServerRequest, DeleteResourceServerRequestDict
+from .delete_terms_request import DeleteTermsRequest, DeleteTermsRequestDict
+from .delete_user_attributes_request import DeleteUserAttributesRequest, DeleteUserAttributesRequestDict
+from .delete_user_pool_client_request import DeleteUserPoolClientRequest, DeleteUserPoolClientRequestDict
+from .delete_user_pool_client_secret_request import (
+    DeleteUserPoolClientSecretRequest,
+    DeleteUserPoolClientSecretRequestDict,
+)
+from .delete_user_pool_domain_request import DeleteUserPoolDomainRequest, DeleteUserPoolDomainRequestDict
+from .delete_user_pool_replica_request import DeleteUserPoolReplicaRequest, DeleteUserPoolReplicaRequestDict
+from .delete_user_pool_replica_response import DeleteUserPoolReplicaResponse, DeleteUserPoolReplicaResponseDict
+from .delete_user_pool_request import DeleteUserPoolRequest, DeleteUserPoolRequestDict
+from .delete_user_request import DeleteUserRequest, DeleteUserRequestDict
+from .delete_web_authn_credential_request import DeleteWebAuthnCredentialRequest, DeleteWebAuthnCredentialRequestDict
+from .describe_dataset_response import DescribeDatasetResponse, DescribeDatasetResponseDict
+from .describe_identity_input import DescribeIdentityInput, DescribeIdentityInputDict
+from .describe_identity_pool_input import DescribeIdentityPoolInput, DescribeIdentityPoolInputDict
+from .describe_identity_pool_usage_response import (
+    DescribeIdentityPoolUsageResponse,
+    DescribeIdentityPoolUsageResponseDict,
+)
+from .describe_identity_provider_request import DescribeIdentityProviderRequest, DescribeIdentityProviderRequestDict
+from .describe_identity_provider_response import DescribeIdentityProviderResponse, DescribeIdentityProviderResponseDict
+from .describe_identity_usage_response import DescribeIdentityUsageResponse, DescribeIdentityUsageResponseDict
+from .describe_managed_login_branding_by_client_request import (
+    DescribeManagedLoginBrandingByClientRequest,
+    DescribeManagedLoginBrandingByClientRequestDict,
+)
+from .describe_managed_login_branding_by_client_response import (
+    DescribeManagedLoginBrandingByClientResponse,
+    DescribeManagedLoginBrandingByClientResponseDict,
+)
+from .describe_managed_login_branding_request import (
+    DescribeManagedLoginBrandingRequest,
+    DescribeManagedLoginBrandingRequestDict,
+)
+from .describe_managed_login_branding_response import (
+    DescribeManagedLoginBrandingResponse,
+    DescribeManagedLoginBrandingResponseDict,
+)
+from .describe_resource_server_request import DescribeResourceServerRequest, DescribeResourceServerRequestDict
+from .describe_resource_server_response import DescribeResourceServerResponse, DescribeResourceServerResponseDict
+from .describe_risk_configuration_request import DescribeRiskConfigurationRequest, DescribeRiskConfigurationRequestDict
+from .describe_risk_configuration_response import (
+    DescribeRiskConfigurationResponse,
+    DescribeRiskConfigurationResponseDict,
+)
+from .describe_terms_by_client_request import DescribeTermsByClientRequest, DescribeTermsByClientRequestDict
+from .describe_terms_by_client_response import DescribeTermsByClientResponse, DescribeTermsByClientResponseDict
+from .describe_terms_request import DescribeTermsRequest, DescribeTermsRequestDict
+from .describe_terms_response import DescribeTermsResponse, DescribeTermsResponseDict
+from .describe_user_import_job_request import DescribeUserImportJobRequest, DescribeUserImportJobRequestDict
+from .describe_user_import_job_response import DescribeUserImportJobResponse, DescribeUserImportJobResponseDict
+from .describe_user_pool_client_request import DescribeUserPoolClientRequest, DescribeUserPoolClientRequestDict
+from .describe_user_pool_client_response import DescribeUserPoolClientResponse, DescribeUserPoolClientResponseDict
+from .describe_user_pool_domain_request import DescribeUserPoolDomainRequest, DescribeUserPoolDomainRequestDict
+from .describe_user_pool_domain_response import DescribeUserPoolDomainResponse, DescribeUserPoolDomainResponseDict
+from .describe_user_pool_request import DescribeUserPoolRequest, DescribeUserPoolRequestDict
+from .describe_user_pool_response import DescribeUserPoolResponse, DescribeUserPoolResponseDict
+from .developer_user_already_registered_exception import (
+    DeveloperUserAlreadyRegisteredException,
+    DeveloperUserAlreadyRegisteredExceptionDict,
+)
+from .developer_user_already_registered_exception_error import (
+    DeveloperUserAlreadyRegisteredExceptionError,
+    DeveloperUserAlreadyRegisteredExceptionErrorDict,
+)
+from .device_configuration_type import DeviceConfigurationType, DeviceConfigurationTypeDict
+from .device_key_exists_exception import DeviceKeyExistsException, DeviceKeyExistsExceptionDict
+from .device_key_exists_exception_error import DeviceKeyExistsExceptionError, DeviceKeyExistsExceptionErrorDict
+from .device_secret_verifier_config_type import DeviceSecretVerifierConfigType, DeviceSecretVerifierConfigTypeDict
+from .device_type import DeviceType, DeviceTypeDict
+from .domain_description_type import DomainDescriptionType, DomainDescriptionTypeDict
+from .duplicate_provider_exception import DuplicateProviderException, DuplicateProviderExceptionDict
+from .duplicate_provider_exception_error import DuplicateProviderExceptionError, DuplicateProviderExceptionErrorDict
+from .email_configuration_type import EmailConfigurationType, EmailConfigurationTypeDict
+from .email_mfa_config_type import EmailMfaConfigType, EmailMfaConfigTypeDict
+from .email_mfa_settings_type import EmailMfaSettingsType, EmailMfaSettingsTypeDict
+from .eums_sms_configuration_type import EumsSmsConfigurationType, EumsSmsConfigurationTypeDict
+from .event_context_data_type import EventContextDataType, EventContextDataTypeDict
+from .event_feedback_type import EventFeedbackType, EventFeedbackTypeDict
+from .event_risk_type import EventRiskType, EventRiskTypeDict
+from .external_service_exception import ExternalServiceException, ExternalServiceExceptionDict
+from .external_service_exception_error import ExternalServiceExceptionError, ExternalServiceExceptionErrorDict
+from .failover_type import FailoverType, FailoverTypeDict
+from .feature_unavailable_in_tier_exception import (
+    FeatureUnavailableInTierException,
+    FeatureUnavailableInTierExceptionDict,
+)
+from .feature_unavailable_in_tier_exception_error import (
+    FeatureUnavailableInTierExceptionError,
+    FeatureUnavailableInTierExceptionErrorDict,
+)
+from .firehose_configuration_type import FirehoseConfigurationType, FirehoseConfigurationTypeDict
+from .forbidden_exception import ForbiddenException, ForbiddenExceptionDict
+from .forbidden_exception_error import ForbiddenExceptionError, ForbiddenExceptionErrorDict
+from .forget_device_request import ForgetDeviceRequest, ForgetDeviceRequestDict
+from .forgot_password_request import ForgotPasswordRequest, ForgotPasswordRequestDict
+from .forgot_password_response import ForgotPasswordResponse, ForgotPasswordResponseDict
+from .get_bulk_publish_details_response import GetBulkPublishDetailsResponse, GetBulkPublishDetailsResponseDict
+from .get_client_token_request import GetClientTokenRequest, GetClientTokenRequestDict
+from .get_client_token_response import GetClientTokenResponse, GetClientTokenResponseDict
+from .get_cognito_events_response import GetCognitoEventsResponse, GetCognitoEventsResponseDict
+from .get_credentials_for_identity_input import GetCredentialsForIdentityInput, GetCredentialsForIdentityInputDict
+from .get_credentials_for_identity_response import (
+    GetCredentialsForIdentityResponse,
+    GetCredentialsForIdentityResponseDict,
+)
+from .get_csv_header_request import GetCsvHeaderRequest, GetCsvHeaderRequestDict
+from .get_csv_header_response import GetCsvHeaderResponse, GetCsvHeaderResponseDict
+from .get_device_request import GetDeviceRequest, GetDeviceRequestDict
+from .get_device_response import GetDeviceResponse, GetDeviceResponseDict
+from .get_group_request import GetGroupRequest, GetGroupRequestDict
+from .get_group_response import GetGroupResponse, GetGroupResponseDict
+from .get_id_input import GetIdInput, GetIdInputDict
+from .get_id_response import GetIdResponse, GetIdResponseDict
+from .get_identity_pool_configuration_response import (
+    GetIdentityPoolConfigurationResponse,
+    GetIdentityPoolConfigurationResponseDict,
+)
+from .get_identity_pool_roles_input import GetIdentityPoolRolesInput, GetIdentityPoolRolesInputDict
+from .get_identity_pool_roles_response import GetIdentityPoolRolesResponse, GetIdentityPoolRolesResponseDict
+from .get_identity_provider_by_identifier_request import (
+    GetIdentityProviderByIdentifierRequest,
+    GetIdentityProviderByIdentifierRequestDict,
+)
+from .get_identity_provider_by_identifier_response import (
+    GetIdentityProviderByIdentifierResponse,
+    GetIdentityProviderByIdentifierResponseDict,
+)
+from .get_log_delivery_configuration_request import (
+    GetLogDeliveryConfigurationRequest,
+    GetLogDeliveryConfigurationRequestDict,
+)
+from .get_log_delivery_configuration_response import (
+    GetLogDeliveryConfigurationResponse,
+    GetLogDeliveryConfigurationResponseDict,
+)
+from .get_open_id_token_for_developer_identity_input import (
+    GetOpenIdTokenForDeveloperIdentityInput,
+    GetOpenIdTokenForDeveloperIdentityInputDict,
+)
+from .get_open_id_token_for_developer_identity_response import (
+    GetOpenIdTokenForDeveloperIdentityResponse,
+    GetOpenIdTokenForDeveloperIdentityResponseDict,
+)
+from .get_open_id_token_input import GetOpenIdTokenInput, GetOpenIdTokenInputDict
+from .get_open_id_token_response import GetOpenIdTokenResponse, GetOpenIdTokenResponseDict
+from .get_principal_tag_attribute_map_input import (
+    GetPrincipalTagAttributeMapInput,
+    GetPrincipalTagAttributeMapInputDict,
+)
+from .get_principal_tag_attribute_map_response import (
+    GetPrincipalTagAttributeMapResponse,
+    GetPrincipalTagAttributeMapResponseDict,
+)
+from .get_provisioned_limit_request import GetProvisionedLimitRequest, GetProvisionedLimitRequestDict
+from .get_provisioned_limit_response import GetProvisionedLimitResponse, GetProvisionedLimitResponseDict
+from .get_signing_certificate_request import GetSigningCertificateRequest, GetSigningCertificateRequestDict
+from .get_signing_certificate_response import GetSigningCertificateResponse, GetSigningCertificateResponseDict
+from .get_tokens_from_refresh_token_request import (
+    GetTokensFromRefreshTokenRequest,
+    GetTokensFromRefreshTokenRequestDict,
+)
+from .get_tokens_from_refresh_token_response import (
+    GetTokensFromRefreshTokenResponse,
+    GetTokensFromRefreshTokenResponseDict,
+)
+from .get_ui_customization_request import GetUiCustomizationRequest, GetUiCustomizationRequestDict
+from .get_ui_customization_response import GetUiCustomizationResponse, GetUiCustomizationResponseDict
+from .get_user_attribute_verification_code_request import (
+    GetUserAttributeVerificationCodeRequest,
+    GetUserAttributeVerificationCodeRequestDict,
+)
+from .get_user_attribute_verification_code_response import (
+    GetUserAttributeVerificationCodeResponse,
+    GetUserAttributeVerificationCodeResponseDict,
+)
+from .get_user_auth_factors_request import GetUserAuthFactorsRequest, GetUserAuthFactorsRequestDict
+from .get_user_auth_factors_response import GetUserAuthFactorsResponse, GetUserAuthFactorsResponseDict
+from .get_user_pool_client_session_configuration_request import (
+    GetUserPoolClientSessionConfigurationRequest,
+    GetUserPoolClientSessionConfigurationRequestDict,
+)
+from .get_user_pool_client_session_configuration_response import (
+    GetUserPoolClientSessionConfigurationResponse,
+    GetUserPoolClientSessionConfigurationResponseDict,
+)
+from .get_user_pool_mfa_config_request import GetUserPoolMfaConfigRequest, GetUserPoolMfaConfigRequestDict
+from .get_user_pool_mfa_config_response import GetUserPoolMfaConfigResponse, GetUserPoolMfaConfigResponseDict
+from .get_user_pool_session_configuration_request import (
+    GetUserPoolSessionConfigurationRequest,
+    GetUserPoolSessionConfigurationRequestDict,
+)
+from .get_user_pool_session_configuration_response import (
+    GetUserPoolSessionConfigurationResponse,
+    GetUserPoolSessionConfigurationResponseDict,
+)
+from .get_user_request import GetUserRequest, GetUserRequestDict
+from .get_user_response import GetUserResponse, GetUserResponseDict
+from .global_sign_out_request import GlobalSignOutRequest, GlobalSignOutRequestDict
+from .group_exists_exception import GroupExistsException, GroupExistsExceptionDict
+from .group_exists_exception_error import GroupExistsExceptionError, GroupExistsExceptionErrorDict
+from .group_type import GroupType, GroupTypeDict
+from .http_header import HttpHeader, HttpHeaderDict
+from .identity_description import IdentityDescription, IdentityDescriptionDict
+from .identity_pool import IdentityPool, IdentityPoolDict
+from .identity_pool_short_description import IdentityPoolShortDescription, IdentityPoolShortDescriptionDict
+from .identity_pool_usage import IdentityPoolUsage, IdentityPoolUsageDict
+from .identity_provider_type import IdentityProviderType, IdentityProviderTypeDict
+from .identity_usage import IdentityUsage, IdentityUsageDict
+from .identitypools_configuration_request import (
+    IdentitypoolsConfigurationRequest,
+    IdentitypoolsConfigurationRequestDict,
+)
+from .identitypools_events_request import IdentitypoolsEventsRequest, IdentitypoolsEventsRequestDict
+from .identitypools_identities_datasets_dataset_name_request import (
+    IdentitypoolsIdentitiesDatasetsDatasetNameRequest,
+    IdentitypoolsIdentitiesDatasetsDatasetNameRequestDict,
+)
+from .identitypools_identity_device_request import (
+    IdentitypoolsIdentityDeviceRequest,
+    IdentitypoolsIdentityDeviceRequestDict,
+)
+from .inbound_federation_lambda_type import InboundFederationLambdaType, InboundFederationLambdaTypeDict
+from .initiate_auth_request import InitiateAuthRequest, InitiateAuthRequestDict
+from .initiate_auth_response import InitiateAuthResponse, InitiateAuthResponseDict
+from .internal_error_exception import InternalErrorException, InternalErrorExceptionDict
+from .internal_error_exception_error import InternalErrorExceptionError, InternalErrorExceptionErrorDict
+from .internal_server_exception import InternalServerException, InternalServerExceptionDict
+from .internal_server_exception_error import InternalServerExceptionError, InternalServerExceptionErrorDict
+from .invalid_configuration_exception import InvalidConfigurationException, InvalidConfigurationExceptionDict
+from .invalid_configuration_exception_error import (
+    InvalidConfigurationExceptionError,
+    InvalidConfigurationExceptionErrorDict,
+)
+from .invalid_email_role_access_policy_exception import (
+    InvalidEmailRoleAccessPolicyException,
+    InvalidEmailRoleAccessPolicyExceptionDict,
+)
+from .invalid_email_role_access_policy_exception_error import (
+    InvalidEmailRoleAccessPolicyExceptionError,
+    InvalidEmailRoleAccessPolicyExceptionErrorDict,
+)
+from .invalid_lambda_function_output_exception import (
+    InvalidLambdaFunctionOutputException,
+    InvalidLambdaFunctionOutputExceptionDict,
+)
+from .invalid_lambda_function_output_exception_error import (
+    InvalidLambdaFunctionOutputExceptionError,
+    InvalidLambdaFunctionOutputExceptionErrorDict,
+)
+from .invalid_lambda_response_exception import InvalidLambdaResponseException, InvalidLambdaResponseExceptionDict
+from .invalid_lambda_response_exception_error import (
+    InvalidLambdaResponseExceptionError,
+    InvalidLambdaResponseExceptionErrorDict,
+)
+from .invalid_o_auth_flow_exception import InvalidOAuthFlowException, InvalidOAuthFlowExceptionDict
+from .invalid_o_auth_flow_exception_error import InvalidOAuthFlowExceptionError, InvalidOAuthFlowExceptionErrorDict
+from .invalid_parameter_exception import InvalidParameterException, InvalidParameterExceptionDict
+from .invalid_parameter_exception_error import InvalidParameterExceptionError, InvalidParameterExceptionErrorDict
+from .issuer_configuration_type import IssuerConfigurationType, IssuerConfigurationTypeDict
+from .key_configuration_type import KeyConfigurationType, KeyConfigurationTypeDict
+from .lambda_config_type import LambdaConfigType, LambdaConfigTypeDict
+from .lambda_throttled_exception import LambdaThrottledException, LambdaThrottledExceptionDict
+from .lambda_throttled_exception_error import LambdaThrottledExceptionError, LambdaThrottledExceptionErrorDict
+from .limit_definition_type import LimitDefinitionType, LimitDefinitionTypeDict
+from .limit_type import LimitType, LimitTypeDict
+from .list_datasets_response import ListDatasetsResponse, ListDatasetsResponseDict
+from .list_devices_request import ListDevicesRequest, ListDevicesRequestDict
+from .list_devices_response import ListDevicesResponse, ListDevicesResponseDict
+from .list_groups_request import ListGroupsRequest, ListGroupsRequestDict
+from .list_groups_response import ListGroupsResponse, ListGroupsResponseDict
+from .list_identities_input import ListIdentitiesInput, ListIdentitiesInputDict
+from .list_identities_response import ListIdentitiesResponse, ListIdentitiesResponseDict
+from .list_identity_pool_usage_response import ListIdentityPoolUsageResponse, ListIdentityPoolUsageResponseDict
+from .list_identity_pools_input import ListIdentityPoolsInput, ListIdentityPoolsInputDict
+from .list_identity_pools_response import ListIdentityPoolsResponse, ListIdentityPoolsResponseDict
+from .list_identity_providers_request import ListIdentityProvidersRequest, ListIdentityProvidersRequestDict
+from .list_identity_providers_response import ListIdentityProvidersResponse, ListIdentityProvidersResponseDict
+from .list_records_response import ListRecordsResponse, ListRecordsResponseDict
+from .list_resource_servers_request import ListResourceServersRequest, ListResourceServersRequestDict
+from .list_resource_servers_response import ListResourceServersResponse, ListResourceServersResponseDict
+from .list_tags_for_resource_request import ListTagsForResourceRequest, ListTagsForResourceRequestDict
+from .list_tags_for_resource_response import ListTagsForResourceResponse, ListTagsForResourceResponseDict
+from .list_terms_request import ListTermsRequest, ListTermsRequestDict
+from .list_terms_response import ListTermsResponse, ListTermsResponseDict
+from .list_user_import_jobs_request import ListUserImportJobsRequest, ListUserImportJobsRequestDict
+from .list_user_import_jobs_response import ListUserImportJobsResponse, ListUserImportJobsResponseDict
+from .list_user_pool_client_secrets_request import (
+    ListUserPoolClientSecretsRequest,
+    ListUserPoolClientSecretsRequestDict,
+)
+from .list_user_pool_client_secrets_response import (
+    ListUserPoolClientSecretsResponse,
+    ListUserPoolClientSecretsResponseDict,
+)
+from .list_user_pool_clients_request import ListUserPoolClientsRequest, ListUserPoolClientsRequestDict
+from .list_user_pool_clients_response import ListUserPoolClientsResponse, ListUserPoolClientsResponseDict
+from .list_user_pool_replicas_request import ListUserPoolReplicasRequest, ListUserPoolReplicasRequestDict
+from .list_user_pool_replicas_response import ListUserPoolReplicasResponse, ListUserPoolReplicasResponseDict
+from .list_user_pools_request import ListUserPoolsRequest, ListUserPoolsRequestDict
+from .list_user_pools_response import ListUserPoolsResponse, ListUserPoolsResponseDict
+from .list_user_sessions_request import ListUserSessionsRequest, ListUserSessionsRequestDict
+from .list_user_sessions_response import ListUserSessionsResponse, ListUserSessionsResponseDict
+from .list_users_in_group_request import ListUsersInGroupRequest, ListUsersInGroupRequestDict
+from .list_users_in_group_response import ListUsersInGroupResponse, ListUsersInGroupResponseDict
+from .list_users_request import ListUsersRequest, ListUsersRequestDict
+from .list_users_response import ListUsersResponse, ListUsersResponseDict
+from .list_web_authn_credentials_request import ListWebAuthnCredentialsRequest, ListWebAuthnCredentialsRequestDict
+from .list_web_authn_credentials_response import ListWebAuthnCredentialsResponse, ListWebAuthnCredentialsResponseDict
+from .log_configuration_type import LogConfigurationType, LogConfigurationTypeDict
+from .log_delivery_configuration_type import LogDeliveryConfigurationType, LogDeliveryConfigurationTypeDict
+from .lookup_developer_identity_input import LookupDeveloperIdentityInput, LookupDeveloperIdentityInputDict
+from .lookup_developer_identity_response import LookupDeveloperIdentityResponse, LookupDeveloperIdentityResponseDict
+from .managed_login_branding_type import ManagedLoginBrandingType, ManagedLoginBrandingTypeDict
+from .mapping_rule import MappingRule, MappingRuleDict
+from .merge_developer_identities_input import MergeDeveloperIdentitiesInput, MergeDeveloperIdentitiesInputDict
+from .merge_developer_identities_response import MergeDeveloperIdentitiesResponse, MergeDeveloperIdentitiesResponseDict
+from .message_template_type import MessageTemplateType, MessageTemplateTypeDict
+from .mfa_option_type import MfaOptionType, MfaOptionTypeDict
+from .new_device_metadata_type import NewDeviceMetadataType, NewDeviceMetadataTypeDict
+from .not_authorized_exception import NotAuthorizedException, NotAuthorizedExceptionDict
+from .not_authorized_exception_error import NotAuthorizedExceptionError, NotAuthorizedExceptionErrorDict
+from .notify_configuration_type import NotifyConfigurationType, NotifyConfigurationTypeDict
+from .notify_email_type import NotifyEmailType, NotifyEmailTypeDict
+from .number_attribute_constraints_type import NumberAttributeConstraintsType, NumberAttributeConstraintsTypeDict
+from .password_policy_type import PasswordPolicyType, PasswordPolicyTypeDict
+from .pre_token_generation_version_config_type import (
+    PreTokenGenerationVersionConfigType,
+    PreTokenGenerationVersionConfigTypeDict,
+)
+from .provider_description import ProviderDescription, ProviderDescriptionDict
+from .provider_user_identifier_type import ProviderUserIdentifierType, ProviderUserIdentifierTypeDict
+from .push_sync import PushSync, PushSyncDict
+from .record import Record, RecordDict
+from .record_patch import RecordPatch, RecordPatchDict
+from .recovery_option_type import RecoveryOptionType, RecoveryOptionTypeDict
+from .refresh_token_rotation_type import RefreshTokenRotationType, RefreshTokenRotationTypeDict
+from .register_device_response import RegisterDeviceResponse, RegisterDeviceResponseDict
+from .resend_confirmation_code_request import ResendConfirmationCodeRequest, ResendConfirmationCodeRequestDict
+from .resend_confirmation_code_response import ResendConfirmationCodeResponse, ResendConfirmationCodeResponseDict
+from .resource_conflict_exception import ResourceConflictException, ResourceConflictExceptionDict
+from .resource_conflict_exception_error import ResourceConflictExceptionError, ResourceConflictExceptionErrorDict
+from .resource_not_found_exception import ResourceNotFoundException, ResourceNotFoundExceptionDict
+from .resource_not_found_exception_error import ResourceNotFoundExceptionError, ResourceNotFoundExceptionErrorDict
+from .resource_server_scope_type import ResourceServerScopeType, ResourceServerScopeTypeDict
+from .resource_server_type import ResourceServerType, ResourceServerTypeDict
+from .respond_to_auth_challenge_request import RespondToAuthChallengeRequest, RespondToAuthChallengeRequestDict
+from .respond_to_auth_challenge_response import RespondToAuthChallengeResponse, RespondToAuthChallengeResponseDict
+from .revoke_token_request import RevokeTokenRequest, RevokeTokenRequestDict
+from .revoke_user_session_request import RevokeUserSessionRequest, RevokeUserSessionRequestDict
+from .risk_configuration_type import RiskConfigurationType, RiskConfigurationTypeDict
+from .risk_exception_configuration_type import RiskExceptionConfigurationType, RiskExceptionConfigurationTypeDict
+from .role_mapping import RoleMapping, RoleMappingDict
+from .routing_type import RoutingType, RoutingTypeDict
+from .rules_configuration_type import RulesConfigurationType, RulesConfigurationTypeDict
+from .s3_configuration_type import S3ConfigurationType, S3ConfigurationTypeDict
+from .schema_attribute_type import SchemaAttributeType, SchemaAttributeTypeDict
+from .session_description_type import SessionDescriptionType, SessionDescriptionTypeDict
+from .session_location_type import SessionLocationType, SessionLocationTypeDict
+from .set_identity_pool_configuration_response import (
+    SetIdentityPoolConfigurationResponse,
+    SetIdentityPoolConfigurationResponseDict,
+)
+from .set_identity_pool_roles_input import SetIdentityPoolRolesInput, SetIdentityPoolRolesInputDict
+from .set_log_delivery_configuration_request import (
+    SetLogDeliveryConfigurationRequest,
+    SetLogDeliveryConfigurationRequestDict,
+)
+from .set_log_delivery_configuration_response import (
+    SetLogDeliveryConfigurationResponse,
+    SetLogDeliveryConfigurationResponseDict,
+)
+from .set_principal_tag_attribute_map_input import (
+    SetPrincipalTagAttributeMapInput,
+    SetPrincipalTagAttributeMapInputDict,
+)
+from .set_principal_tag_attribute_map_response import (
+    SetPrincipalTagAttributeMapResponse,
+    SetPrincipalTagAttributeMapResponseDict,
+)
+from .set_risk_configuration_request import SetRiskConfigurationRequest, SetRiskConfigurationRequestDict
+from .set_risk_configuration_response import SetRiskConfigurationResponse, SetRiskConfigurationResponseDict
+from .set_ui_customization_request import SetUiCustomizationRequest, SetUiCustomizationRequestDict
+from .set_ui_customization_response import SetUiCustomizationResponse, SetUiCustomizationResponseDict
+from .set_user_mfa_preference_request import SetUserMfaPreferenceRequest, SetUserMfaPreferenceRequestDict
+from .set_user_pool_client_session_configuration_request import (
+    SetUserPoolClientSessionConfigurationRequest,
+    SetUserPoolClientSessionConfigurationRequestDict,
+)
+from .set_user_pool_client_session_configuration_response import (
+    SetUserPoolClientSessionConfigurationResponse,
+    SetUserPoolClientSessionConfigurationResponseDict,
+)
+from .set_user_pool_mfa_config_request import SetUserPoolMfaConfigRequest, SetUserPoolMfaConfigRequestDict
+from .set_user_pool_mfa_config_response import SetUserPoolMfaConfigResponse, SetUserPoolMfaConfigResponseDict
+from .set_user_pool_session_configuration_request import (
+    SetUserPoolSessionConfigurationRequest,
+    SetUserPoolSessionConfigurationRequestDict,
+)
+from .set_user_pool_session_configuration_response import (
+    SetUserPoolSessionConfigurationResponse,
+    SetUserPoolSessionConfigurationResponseDict,
+)
+from .set_user_settings_request import SetUserSettingsRequest, SetUserSettingsRequestDict
+from .sign_in_policy_type import SignInPolicyType, SignInPolicyTypeDict
+from .sign_up_request import SignUpRequest, SignUpRequestDict
+from .sign_up_response import SignUpResponse, SignUpResponseDict
+from .sms_configuration_type import SmsConfigurationType, SmsConfigurationTypeDict
+from .sms_mfa_config_type import SmsMfaConfigType, SmsMfaConfigTypeDict
+from .sms_mfa_settings_type import SmsMfaSettingsType, SmsMfaSettingsTypeDict
+from .software_token_mfa_config_type import SoftwareTokenMfaConfigType, SoftwareTokenMfaConfigTypeDict
+from .software_token_mfa_settings_type import SoftwareTokenMfaSettingsType, SoftwareTokenMfaSettingsTypeDict
+from .start_user_import_job_request import StartUserImportJobRequest, StartUserImportJobRequestDict
+from .start_user_import_job_response import StartUserImportJobResponse, StartUserImportJobResponseDict
+from .start_web_authn_registration_request import StartWebAuthnRegistrationRequest, StartWebAuthnRegistrationRequestDict
+from .start_web_authn_registration_response import (
+    StartWebAuthnRegistrationResponse,
+    StartWebAuthnRegistrationResponseDict,
+)
+from .stop_user_import_job_request import StopUserImportJobRequest, StopUserImportJobRequestDict
+from .stop_user_import_job_response import StopUserImportJobResponse, StopUserImportJobResponseDict
+from .string_attribute_constraints_type import StringAttributeConstraintsType, StringAttributeConstraintsTypeDict
+from .tag_resource_request import TagResourceRequest, TagResourceRequestDict
+from .terms_description_type import TermsDescriptionType, TermsDescriptionTypeDict
+from .terms_type import TermsType, TermsTypeDict
+from .token_validity_units_type import TokenValidityUnitsType, TokenValidityUnitsTypeDict
+from .too_many_requests_exception import TooManyRequestsException, TooManyRequestsExceptionDict
+from .too_many_requests_exception_error import TooManyRequestsExceptionError, TooManyRequestsExceptionErrorDict
+from .ui_customization_type import UiCustomizationType, UiCustomizationTypeDict
+from .unauthorized_exception import UnauthorizedException, UnauthorizedExceptionDict
+from .unauthorized_exception_error import UnauthorizedExceptionError, UnauthorizedExceptionErrorDict
+from .unlink_developer_identity_input import UnlinkDeveloperIdentityInput, UnlinkDeveloperIdentityInputDict
+from .unlink_identity_input import UnlinkIdentityInput, UnlinkIdentityInputDict
+from .unprocessed_identity_id import UnprocessedIdentityId, UnprocessedIdentityIdDict
+from .untag_resource_request import UntagResourceRequest, UntagResourceRequestDict
+from .update_auth_event_feedback_request import UpdateAuthEventFeedbackRequest, UpdateAuthEventFeedbackRequestDict
+from .update_device_status_request import UpdateDeviceStatusRequest, UpdateDeviceStatusRequestDict
+from .update_group_request import UpdateGroupRequest, UpdateGroupRequestDict
+from .update_group_response import UpdateGroupResponse, UpdateGroupResponseDict
+from .update_identity_provider_request import UpdateIdentityProviderRequest, UpdateIdentityProviderRequestDict
+from .update_identity_provider_response import UpdateIdentityProviderResponse, UpdateIdentityProviderResponseDict
+from .update_managed_login_branding_request import (
+    UpdateManagedLoginBrandingRequest,
+    UpdateManagedLoginBrandingRequestDict,
+)
+from .update_managed_login_branding_response import (
+    UpdateManagedLoginBrandingResponse,
+    UpdateManagedLoginBrandingResponseDict,
+)
+from .update_provisioned_limit_request import UpdateProvisionedLimitRequest, UpdateProvisionedLimitRequestDict
+from .update_provisioned_limit_response import UpdateProvisionedLimitResponse, UpdateProvisionedLimitResponseDict
+from .update_records_response import UpdateRecordsResponse, UpdateRecordsResponseDict
+from .update_resource_server_request import UpdateResourceServerRequest, UpdateResourceServerRequestDict
+from .update_resource_server_response import UpdateResourceServerResponse, UpdateResourceServerResponseDict
+from .update_terms_request import UpdateTermsRequest, UpdateTermsRequestDict
+from .update_terms_response import UpdateTermsResponse, UpdateTermsResponseDict
+from .update_user_attributes_request import UpdateUserAttributesRequest, UpdateUserAttributesRequestDict
+from .update_user_attributes_response import UpdateUserAttributesResponse, UpdateUserAttributesResponseDict
+from .update_user_pool_client_request import UpdateUserPoolClientRequest, UpdateUserPoolClientRequestDict
+from .update_user_pool_client_response import UpdateUserPoolClientResponse, UpdateUserPoolClientResponseDict
+from .update_user_pool_domain_request import UpdateUserPoolDomainRequest, UpdateUserPoolDomainRequestDict
+from .update_user_pool_domain_response import UpdateUserPoolDomainResponse, UpdateUserPoolDomainResponseDict
+from .update_user_pool_replica_request import UpdateUserPoolReplicaRequest, UpdateUserPoolReplicaRequestDict
+from .update_user_pool_replica_response import UpdateUserPoolReplicaResponse, UpdateUserPoolReplicaResponseDict
+from .update_user_pool_request import UpdateUserPoolRequest, UpdateUserPoolRequestDict
+from .user_attribute_update_settings_type import UserAttributeUpdateSettingsType, UserAttributeUpdateSettingsTypeDict
+from .user_context_data_type import UserContextDataType, UserContextDataTypeDict
+from .user_import_job_type import UserImportJobType, UserImportJobTypeDict
+from .user_pool_add_ons_type import UserPoolAddOnsType, UserPoolAddOnsTypeDict
+from .user_pool_client_description import UserPoolClientDescription, UserPoolClientDescriptionDict
+from .user_pool_client_type import UserPoolClientType, UserPoolClientTypeDict
+from .user_pool_description_type import UserPoolDescriptionType, UserPoolDescriptionTypeDict
+from .user_pool_policy_type import UserPoolPolicyType, UserPoolPolicyTypeDict
+from .user_pool_replica_type import UserPoolReplicaType, UserPoolReplicaTypeDict
+from .user_pool_token_session_config_type import UserPoolTokenSessionConfigType, UserPoolTokenSessionConfigTypeDict
+from .user_pool_type import UserPoolType, UserPoolTypeDict
+from .user_type import UserType, UserTypeDict
+from .username_configuration_type import UsernameConfigurationType, UsernameConfigurationTypeDict
+from .verification_message_template_type import VerificationMessageTemplateType, VerificationMessageTemplateTypeDict
+from .verify_software_token_request import VerifySoftwareTokenRequest, VerifySoftwareTokenRequestDict
+from .verify_software_token_response import VerifySoftwareTokenResponse, VerifySoftwareTokenResponseDict
+from .verify_user_attribute_request import VerifyUserAttributeRequest, VerifyUserAttributeRequestDict
+from .web_authn_configuration_type import WebAuthnConfigurationType, WebAuthnConfigurationTypeDict
+from .web_authn_credential_description import WebAuthnCredentialDescription, WebAuthnCredentialDescriptionDict
+from .web_authn_mfa_settings_type import WebAuthnMfaSettingsType, WebAuthnMfaSettingsTypeDict
+
+__all__ = [
+    "enums",
+    "AccessDeniedException",
+    "AccessDeniedExceptionDict",
+    "AccessDeniedExceptionError",
+    "AccessDeniedExceptionErrorDict",
+    "AccountRecoverySettingType",
+    "AccountRecoverySettingTypeDict",
+    "AccountTakeoverActionType",
+    "AccountTakeoverActionTypeDict",
+    "AccountTakeoverActionsType",
+    "AccountTakeoverActionsTypeDict",
+    "AccountTakeoverRiskConfigurationType",
+    "AccountTakeoverRiskConfigurationTypeDict",
+    "AcrLevelConfigType",
+    "AcrLevelConfigTypeDict",
+    "AddCustomAttributesRequest",
+    "AddCustomAttributesRequestDict",
+    "AddUserPoolClientSecretRequest",
+    "AddUserPoolClientSecretRequestDict",
+    "AddUserPoolClientSecretResponse",
+    "AddUserPoolClientSecretResponseDict",
+    "AdminAddUserToGroupRequest",
+    "AdminAddUserToGroupRequestDict",
+    "AdminConfirmSignUpRequest",
+    "AdminConfirmSignUpRequestDict",
+    "AdminCreateUserConfigType",
+    "AdminCreateUserConfigTypeDict",
+    "AdminCreateUserRequest",
+    "AdminCreateUserRequestDict",
+    "AdminCreateUserResponse",
+    "AdminCreateUserResponseDict",
+    "AdminDeleteSoftwareTokenRequest",
+    "AdminDeleteSoftwareTokenRequestDict",
+    "AdminDeleteUserAttributesRequest",
+    "AdminDeleteUserAttributesRequestDict",
+    "AdminDeleteUserRequest",
+    "AdminDeleteUserRequestDict",
+    "AdminDisableProviderForUserRequest",
+    "AdminDisableProviderForUserRequestDict",
+    "AdminDisableUserRequest",
+    "AdminDisableUserRequestDict",
+    "AdminEnableUserRequest",
+    "AdminEnableUserRequestDict",
+    "AdminForgetDeviceRequest",
+    "AdminForgetDeviceRequestDict",
+    "AdminGetDeviceRequest",
+    "AdminGetDeviceRequestDict",
+    "AdminGetDeviceResponse",
+    "AdminGetDeviceResponseDict",
+    "AdminGetUserAuthFactorsRequest",
+    "AdminGetUserAuthFactorsRequestDict",
+    "AdminGetUserAuthFactorsResponse",
+    "AdminGetUserAuthFactorsResponseDict",
+    "AdminGetUserRequest",
+    "AdminGetUserRequestDict",
+    "AdminGetUserResponse",
+    "AdminGetUserResponseDict",
+    "AdminInitiateAuthRequest",
+    "AdminInitiateAuthRequestDict",
+    "AdminInitiateAuthResponse",
+    "AdminInitiateAuthResponseDict",
+    "AdminLinkProviderForUserRequest",
+    "AdminLinkProviderForUserRequestDict",
+    "AdminListDevicesRequest",
+    "AdminListDevicesRequestDict",
+    "AdminListDevicesResponse",
+    "AdminListDevicesResponseDict",
+    "AdminListGroupsForUserRequest",
+    "AdminListGroupsForUserRequestDict",
+    "AdminListGroupsForUserResponse",
+    "AdminListGroupsForUserResponseDict",
+    "AdminListUserAuthEventsRequest",
+    "AdminListUserAuthEventsRequestDict",
+    "AdminListUserAuthEventsResponse",
+    "AdminListUserAuthEventsResponseDict",
+    "AdminListUserSessionsRequest",
+    "AdminListUserSessionsRequestDict",
+    "AdminListUserSessionsResponse",
+    "AdminListUserSessionsResponseDict",
+    "AdminRemoveUserFromGroupRequest",
+    "AdminRemoveUserFromGroupRequestDict",
+    "AdminResetUserPasswordRequest",
+    "AdminResetUserPasswordRequestDict",
+    "AdminRespondToAuthChallengeRequest",
+    "AdminRespondToAuthChallengeRequestDict",
+    "AdminRespondToAuthChallengeResponse",
+    "AdminRespondToAuthChallengeResponseDict",
+    "AdminRevokeUserSessionRequest",
+    "AdminRevokeUserSessionRequestDict",
+    "AdminSetUserMfaPreferenceRequest",
+    "AdminSetUserMfaPreferenceRequestDict",
+    "AdminSetUserPasswordRequest",
+    "AdminSetUserPasswordRequestDict",
+    "AdminSetUserSettingsRequest",
+    "AdminSetUserSettingsRequestDict",
+    "AdminUpdateAuthEventFeedbackRequest",
+    "AdminUpdateAuthEventFeedbackRequestDict",
+    "AdminUpdateDeviceStatusRequest",
+    "AdminUpdateDeviceStatusRequestDict",
+    "AdminUpdateUserAttributesRequest",
+    "AdminUpdateUserAttributesRequestDict",
+    "AdminUserGlobalSignOutRequest",
+    "AdminUserGlobalSignOutRequestDict",
+    "AdvancedSecurityAdditionalFlowsType",
+    "AdvancedSecurityAdditionalFlowsTypeDict",
+    "AliasExistsException",
+    "AliasExistsExceptionDict",
+    "AliasExistsExceptionError",
+    "AliasExistsExceptionErrorDict",
+    "AlreadyStreamedException",
+    "AlreadyStreamedExceptionDict",
+    "AlreadyStreamedExceptionError",
+    "AlreadyStreamedExceptionErrorDict",
+    "AnalyticsConfigurationType",
+    "AnalyticsConfigurationTypeDict",
+    "AnalyticsMetadataType",
+    "AnalyticsMetadataTypeDict",
+    "AssetType",
+    "AssetTypeDict",
+    "AssociateSoftwareTokenRequest",
+    "AssociateSoftwareTokenRequestDict",
+    "AssociateSoftwareTokenResponse",
+    "AssociateSoftwareTokenResponseDict",
+    "AttributeType",
+    "AttributeTypeDict",
+    "AuthEventType",
+    "AuthEventTypeDict",
+    "AuthenticationResultType",
+    "AuthenticationResultTypeDict",
+    "BulkPublishResponse",
+    "BulkPublishResponseDict",
+    "ChallengeResponseType",
+    "ChallengeResponseTypeDict",
+    "ChangePasswordRequest",
+    "ChangePasswordRequestDict",
+    "ClientAuthenticationResultType",
+    "ClientAuthenticationResultTypeDict",
+    "ClientSecretDescriptorType",
+    "ClientSecretDescriptorTypeDict",
+    "ClientSsoSessionConfigType",
+    "ClientSsoSessionConfigTypeDict",
+    "CloudWatchLogsConfigurationType",
+    "CloudWatchLogsConfigurationTypeDict",
+    "CodeDeliveryDetailsType",
+    "CodeDeliveryDetailsTypeDict",
+    "CodeDeliveryFailureException",
+    "CodeDeliveryFailureExceptionDict",
+    "CodeDeliveryFailureExceptionError",
+    "CodeDeliveryFailureExceptionErrorDict",
+    "CodeMismatchException",
+    "CodeMismatchExceptionDict",
+    "CodeMismatchExceptionError",
+    "CodeMismatchExceptionErrorDict",
+    "CognitoIdentityConcurrentModificationException",
+    "CognitoIdentityConcurrentModificationExceptionDict",
+    "CognitoIdentityConcurrentModificationExceptionError",
+    "CognitoIdentityConcurrentModificationExceptionErrorDict",
+    "CognitoIdentityInternalErrorException",
+    "CognitoIdentityInternalErrorExceptionDict",
+    "CognitoIdentityInternalErrorExceptionError",
+    "CognitoIdentityInternalErrorExceptionErrorDict",
+    "CognitoIdentityInvalidParameterException",
+    "CognitoIdentityInvalidParameterExceptionDict",
+    "CognitoIdentityInvalidParameterExceptionError",
+    "CognitoIdentityInvalidParameterExceptionErrorDict",
+    "CognitoIdentityNotAuthorizedException",
+    "CognitoIdentityNotAuthorizedExceptionDict",
+    "CognitoIdentityNotAuthorizedExceptionError",
+    "CognitoIdentityNotAuthorizedExceptionErrorDict",
+    "CognitoIdentityProvider",
+    "CognitoIdentityProviderDict",
+    "CognitoIdentityResourceNotFoundException",
+    "CognitoIdentityResourceNotFoundExceptionDict",
+    "CognitoIdentityResourceNotFoundExceptionError",
+    "CognitoIdentityResourceNotFoundExceptionErrorDict",
+    "CognitoIdentityTooManyRequestsException",
+    "CognitoIdentityTooManyRequestsExceptionDict",
+    "CognitoIdentityTooManyRequestsExceptionError",
+    "CognitoIdentityTooManyRequestsExceptionErrorDict",
+    "CognitoStreams",
+    "CognitoStreamsDict",
+    "CognitoSyncConcurrentModificationException",
+    "CognitoSyncConcurrentModificationExceptionDict",
+    "CognitoSyncConcurrentModificationExceptionError",
+    "CognitoSyncConcurrentModificationExceptionErrorDict",
+    "CognitoSyncInternalErrorException",
+    "CognitoSyncInternalErrorExceptionDict",
+    "CognitoSyncInternalErrorExceptionError",
+    "CognitoSyncInternalErrorExceptionErrorDict",
+    "CognitoSyncInvalidParameterException",
+    "CognitoSyncInvalidParameterExceptionDict",
+    "CognitoSyncInvalidParameterExceptionError",
+    "CognitoSyncInvalidParameterExceptionErrorDict",
+    "CognitoSyncNotAuthorizedException",
+    "CognitoSyncNotAuthorizedExceptionDict",
+    "CognitoSyncNotAuthorizedExceptionError",
+    "CognitoSyncNotAuthorizedExceptionErrorDict",
+    "CognitoSyncResourceConflictException",
+    "CognitoSyncResourceConflictExceptionDict",
+    "CognitoSyncResourceConflictExceptionError",
+    "CognitoSyncResourceConflictExceptionErrorDict",
+    "CognitoSyncResourceNotFoundException",
+    "CognitoSyncResourceNotFoundExceptionDict",
+    "CognitoSyncResourceNotFoundExceptionError",
+    "CognitoSyncResourceNotFoundExceptionErrorDict",
+    "CognitoSyncTooManyRequestsException",
+    "CognitoSyncTooManyRequestsExceptionDict",
+    "CognitoSyncTooManyRequestsExceptionError",
+    "CognitoSyncTooManyRequestsExceptionErrorDict",
+    "CompleteWebAuthnRegistrationRequest",
+    "CompleteWebAuthnRegistrationRequestDict",
+    "CompromisedCredentialsActionsType",
+    "CompromisedCredentialsActionsTypeDict",
+    "CompromisedCredentialsRiskConfigurationType",
+    "CompromisedCredentialsRiskConfigurationTypeDict",
+    "ConcurrentModificationException",
+    "ConcurrentModificationExceptionDict",
+    "ConcurrentModificationExceptionError",
+    "ConcurrentModificationExceptionErrorDict",
+    "ConfirmDeviceRequest",
+    "ConfirmDeviceRequestDict",
+    "ConfirmDeviceResponse",
+    "ConfirmDeviceResponseDict",
+    "ConfirmForgotPasswordRequest",
+    "ConfirmForgotPasswordRequestDict",
+    "ConfirmSignUpRequest",
+    "ConfirmSignUpRequestDict",
+    "ConfirmSignUpResponse",
+    "ConfirmSignUpResponseDict",
+    "ContextDataType",
+    "ContextDataTypeDict",
+    "CreateGroupRequest",
+    "CreateGroupRequestDict",
+    "CreateGroupResponse",
+    "CreateGroupResponseDict",
+    "CreateIdentityPoolInput",
+    "CreateIdentityPoolInputDict",
+    "CreateIdentityProviderRequest",
+    "CreateIdentityProviderRequestDict",
+    "CreateIdentityProviderResponse",
+    "CreateIdentityProviderResponseDict",
+    "CreateManagedLoginBrandingRequest",
+    "CreateManagedLoginBrandingRequestDict",
+    "CreateManagedLoginBrandingResponse",
+    "CreateManagedLoginBrandingResponseDict",
+    "CreateResourceServerRequest",
+    "CreateResourceServerRequestDict",
+    "CreateResourceServerResponse",
+    "CreateResourceServerResponseDict",
+    "CreateTermsRequest",
+    "CreateTermsRequestDict",
+    "CreateTermsResponse",
+    "CreateTermsResponseDict",
+    "CreateUserImportJobRequest",
+    "CreateUserImportJobRequestDict",
+    "CreateUserImportJobResponse",
+    "CreateUserImportJobResponseDict",
+    "CreateUserPoolClientRequest",
+    "CreateUserPoolClientRequestDict",
+    "CreateUserPoolClientResponse",
+    "CreateUserPoolClientResponseDict",
+    "CreateUserPoolDomainRequest",
+    "CreateUserPoolDomainRequestDict",
+    "CreateUserPoolDomainResponse",
+    "CreateUserPoolDomainResponseDict",
+    "CreateUserPoolReplicaRequest",
+    "CreateUserPoolReplicaRequestDict",
+    "CreateUserPoolReplicaResponse",
+    "CreateUserPoolReplicaResponseDict",
+    "CreateUserPoolRequest",
+    "CreateUserPoolRequestDict",
+    "CreateUserPoolResponse",
+    "CreateUserPoolResponseDict",
+    "Credentials",
+    "CredentialsDict",
+    "CustomDomainConfigType",
+    "CustomDomainConfigTypeDict",
+    "CustomEmailLambdaVersionConfigType",
+    "CustomEmailLambdaVersionConfigTypeDict",
+    "CustomSmsLambdaVersionConfigType",
+    "CustomSmsLambdaVersionConfigTypeDict",
+    "Dataset",
+    "DatasetDict",
+    "DeleteDatasetResponse",
+    "DeleteDatasetResponseDict",
+    "DeleteGroupRequest",
+    "DeleteGroupRequestDict",
+    "DeleteIdentitiesInput",
+    "DeleteIdentitiesInputDict",
+    "DeleteIdentitiesResponse",
+    "DeleteIdentitiesResponseDict",
+    "DeleteIdentityPoolInput",
+    "DeleteIdentityPoolInputDict",
+    "DeleteIdentityProviderRequest",
+    "DeleteIdentityProviderRequestDict",
+    "DeleteManagedLoginBrandingRequest",
+    "DeleteManagedLoginBrandingRequestDict",
+    "DeleteResourceServerRequest",
+    "DeleteResourceServerRequestDict",
+    "DeleteTermsRequest",
+    "DeleteTermsRequestDict",
+    "DeleteUserAttributesRequest",
+    "DeleteUserAttributesRequestDict",
+    "DeleteUserPoolClientRequest",
+    "DeleteUserPoolClientRequestDict",
+    "DeleteUserPoolClientSecretRequest",
+    "DeleteUserPoolClientSecretRequestDict",
+    "DeleteUserPoolDomainRequest",
+    "DeleteUserPoolDomainRequestDict",
+    "DeleteUserPoolReplicaRequest",
+    "DeleteUserPoolReplicaRequestDict",
+    "DeleteUserPoolReplicaResponse",
+    "DeleteUserPoolReplicaResponseDict",
+    "DeleteUserPoolRequest",
+    "DeleteUserPoolRequestDict",
+    "DeleteUserRequest",
+    "DeleteUserRequestDict",
+    "DeleteWebAuthnCredentialRequest",
+    "DeleteWebAuthnCredentialRequestDict",
+    "DescribeDatasetResponse",
+    "DescribeDatasetResponseDict",
+    "DescribeIdentityInput",
+    "DescribeIdentityInputDict",
+    "DescribeIdentityPoolInput",
+    "DescribeIdentityPoolInputDict",
+    "DescribeIdentityPoolUsageResponse",
+    "DescribeIdentityPoolUsageResponseDict",
+    "DescribeIdentityProviderRequest",
+    "DescribeIdentityProviderRequestDict",
+    "DescribeIdentityProviderResponse",
+    "DescribeIdentityProviderResponseDict",
+    "DescribeIdentityUsageResponse",
+    "DescribeIdentityUsageResponseDict",
+    "DescribeManagedLoginBrandingByClientRequest",
+    "DescribeManagedLoginBrandingByClientRequestDict",
+    "DescribeManagedLoginBrandingByClientResponse",
+    "DescribeManagedLoginBrandingByClientResponseDict",
+    "DescribeManagedLoginBrandingRequest",
+    "DescribeManagedLoginBrandingRequestDict",
+    "DescribeManagedLoginBrandingResponse",
+    "DescribeManagedLoginBrandingResponseDict",
+    "DescribeResourceServerRequest",
+    "DescribeResourceServerRequestDict",
+    "DescribeResourceServerResponse",
+    "DescribeResourceServerResponseDict",
+    "DescribeRiskConfigurationRequest",
+    "DescribeRiskConfigurationRequestDict",
+    "DescribeRiskConfigurationResponse",
+    "DescribeRiskConfigurationResponseDict",
+    "DescribeTermsByClientRequest",
+    "DescribeTermsByClientRequestDict",
+    "DescribeTermsByClientResponse",
+    "DescribeTermsByClientResponseDict",
+    "DescribeTermsRequest",
+    "DescribeTermsRequestDict",
+    "DescribeTermsResponse",
+    "DescribeTermsResponseDict",
+    "DescribeUserImportJobRequest",
+    "DescribeUserImportJobRequestDict",
+    "DescribeUserImportJobResponse",
+    "DescribeUserImportJobResponseDict",
+    "DescribeUserPoolClientRequest",
+    "DescribeUserPoolClientRequestDict",
+    "DescribeUserPoolClientResponse",
+    "DescribeUserPoolClientResponseDict",
+    "DescribeUserPoolDomainRequest",
+    "DescribeUserPoolDomainRequestDict",
+    "DescribeUserPoolDomainResponse",
+    "DescribeUserPoolDomainResponseDict",
+    "DescribeUserPoolRequest",
+    "DescribeUserPoolRequestDict",
+    "DescribeUserPoolResponse",
+    "DescribeUserPoolResponseDict",
+    "DeveloperUserAlreadyRegisteredException",
+    "DeveloperUserAlreadyRegisteredExceptionDict",
+    "DeveloperUserAlreadyRegisteredExceptionError",
+    "DeveloperUserAlreadyRegisteredExceptionErrorDict",
+    "DeviceConfigurationType",
+    "DeviceConfigurationTypeDict",
+    "DeviceKeyExistsException",
+    "DeviceKeyExistsExceptionDict",
+    "DeviceKeyExistsExceptionError",
+    "DeviceKeyExistsExceptionErrorDict",
+    "DeviceSecretVerifierConfigType",
+    "DeviceSecretVerifierConfigTypeDict",
+    "DeviceType",
+    "DeviceTypeDict",
+    "DomainDescriptionType",
+    "DomainDescriptionTypeDict",
+    "DuplicateProviderException",
+    "DuplicateProviderExceptionDict",
+    "DuplicateProviderExceptionError",
+    "DuplicateProviderExceptionErrorDict",
+    "EmailConfigurationType",
+    "EmailConfigurationTypeDict",
+    "EmailMfaConfigType",
+    "EmailMfaConfigTypeDict",
+    "EmailMfaSettingsType",
+    "EmailMfaSettingsTypeDict",
+    "EumsSmsConfigurationType",
+    "EumsSmsConfigurationTypeDict",
+    "EventContextDataType",
+    "EventContextDataTypeDict",
+    "EventFeedbackType",
+    "EventFeedbackTypeDict",
+    "EventRiskType",
+    "EventRiskTypeDict",
+    "ExternalServiceException",
+    "ExternalServiceExceptionDict",
+    "ExternalServiceExceptionError",
+    "ExternalServiceExceptionErrorDict",
+    "FailoverType",
+    "FailoverTypeDict",
+    "FeatureUnavailableInTierException",
+    "FeatureUnavailableInTierExceptionDict",
+    "FeatureUnavailableInTierExceptionError",
+    "FeatureUnavailableInTierExceptionErrorDict",
+    "FirehoseConfigurationType",
+    "FirehoseConfigurationTypeDict",
+    "ForbiddenException",
+    "ForbiddenExceptionDict",
+    "ForbiddenExceptionError",
+    "ForbiddenExceptionErrorDict",
+    "ForgetDeviceRequest",
+    "ForgetDeviceRequestDict",
+    "ForgotPasswordRequest",
+    "ForgotPasswordRequestDict",
+    "ForgotPasswordResponse",
+    "ForgotPasswordResponseDict",
+    "GetBulkPublishDetailsResponse",
+    "GetBulkPublishDetailsResponseDict",
+    "GetClientTokenRequest",
+    "GetClientTokenRequestDict",
+    "GetClientTokenResponse",
+    "GetClientTokenResponseDict",
+    "GetCognitoEventsResponse",
+    "GetCognitoEventsResponseDict",
+    "GetCredentialsForIdentityInput",
+    "GetCredentialsForIdentityInputDict",
+    "GetCredentialsForIdentityResponse",
+    "GetCredentialsForIdentityResponseDict",
+    "GetCsvHeaderRequest",
+    "GetCsvHeaderRequestDict",
+    "GetCsvHeaderResponse",
+    "GetCsvHeaderResponseDict",
+    "GetDeviceRequest",
+    "GetDeviceRequestDict",
+    "GetDeviceResponse",
+    "GetDeviceResponseDict",
+    "GetGroupRequest",
+    "GetGroupRequestDict",
+    "GetGroupResponse",
+    "GetGroupResponseDict",
+    "GetIdInput",
+    "GetIdInputDict",
+    "GetIdResponse",
+    "GetIdResponseDict",
+    "GetIdentityPoolConfigurationResponse",
+    "GetIdentityPoolConfigurationResponseDict",
+    "GetIdentityPoolRolesInput",
+    "GetIdentityPoolRolesInputDict",
+    "GetIdentityPoolRolesResponse",
+    "GetIdentityPoolRolesResponseDict",
+    "GetIdentityProviderByIdentifierRequest",
+    "GetIdentityProviderByIdentifierRequestDict",
+    "GetIdentityProviderByIdentifierResponse",
+    "GetIdentityProviderByIdentifierResponseDict",
+    "GetLogDeliveryConfigurationRequest",
+    "GetLogDeliveryConfigurationRequestDict",
+    "GetLogDeliveryConfigurationResponse",
+    "GetLogDeliveryConfigurationResponseDict",
+    "GetOpenIdTokenForDeveloperIdentityInput",
+    "GetOpenIdTokenForDeveloperIdentityInputDict",
+    "GetOpenIdTokenForDeveloperIdentityResponse",
+    "GetOpenIdTokenForDeveloperIdentityResponseDict",
+    "GetOpenIdTokenInput",
+    "GetOpenIdTokenInputDict",
+    "GetOpenIdTokenResponse",
+    "GetOpenIdTokenResponseDict",
+    "GetPrincipalTagAttributeMapInput",
+    "GetPrincipalTagAttributeMapInputDict",
+    "GetPrincipalTagAttributeMapResponse",
+    "GetPrincipalTagAttributeMapResponseDict",
+    "GetProvisionedLimitRequest",
+    "GetProvisionedLimitRequestDict",
+    "GetProvisionedLimitResponse",
+    "GetProvisionedLimitResponseDict",
+    "GetSigningCertificateRequest",
+    "GetSigningCertificateRequestDict",
+    "GetSigningCertificateResponse",
+    "GetSigningCertificateResponseDict",
+    "GetTokensFromRefreshTokenRequest",
+    "GetTokensFromRefreshTokenRequestDict",
+    "GetTokensFromRefreshTokenResponse",
+    "GetTokensFromRefreshTokenResponseDict",
+    "GetUiCustomizationRequest",
+    "GetUiCustomizationRequestDict",
+    "GetUiCustomizationResponse",
+    "GetUiCustomizationResponseDict",
+    "GetUserAttributeVerificationCodeRequest",
+    "GetUserAttributeVerificationCodeRequestDict",
+    "GetUserAttributeVerificationCodeResponse",
+    "GetUserAttributeVerificationCodeResponseDict",
+    "GetUserAuthFactorsRequest",
+    "GetUserAuthFactorsRequestDict",
+    "GetUserAuthFactorsResponse",
+    "GetUserAuthFactorsResponseDict",
+    "GetUserPoolClientSessionConfigurationRequest",
+    "GetUserPoolClientSessionConfigurationRequestDict",
+    "GetUserPoolClientSessionConfigurationResponse",
+    "GetUserPoolClientSessionConfigurationResponseDict",
+    "GetUserPoolMfaConfigRequest",
+    "GetUserPoolMfaConfigRequestDict",
+    "GetUserPoolMfaConfigResponse",
+    "GetUserPoolMfaConfigResponseDict",
+    "GetUserPoolSessionConfigurationRequest",
+    "GetUserPoolSessionConfigurationRequestDict",
+    "GetUserPoolSessionConfigurationResponse",
+    "GetUserPoolSessionConfigurationResponseDict",
+    "GetUserRequest",
+    "GetUserRequestDict",
+    "GetUserResponse",
+    "GetUserResponseDict",
+    "GlobalSignOutRequest",
+    "GlobalSignOutRequestDict",
+    "GroupExistsException",
+    "GroupExistsExceptionDict",
+    "GroupExistsExceptionError",
+    "GroupExistsExceptionErrorDict",
+    "GroupType",
+    "GroupTypeDict",
+    "HttpHeader",
+    "HttpHeaderDict",
+    "IdentityDescription",
+    "IdentityDescriptionDict",
+    "IdentityPool",
+    "IdentityPoolDict",
+    "IdentityPoolShortDescription",
+    "IdentityPoolShortDescriptionDict",
+    "IdentityPoolUsage",
+    "IdentityPoolUsageDict",
+    "IdentityProviderType",
+    "IdentityProviderTypeDict",
+    "IdentityUsage",
+    "IdentityUsageDict",
+    "IdentitypoolsConfigurationRequest",
+    "IdentitypoolsConfigurationRequestDict",
+    "IdentitypoolsEventsRequest",
+    "IdentitypoolsEventsRequestDict",
+    "IdentitypoolsIdentitiesDatasetsDatasetNameRequest",
+    "IdentitypoolsIdentitiesDatasetsDatasetNameRequestDict",
+    "IdentitypoolsIdentityDeviceRequest",
+    "IdentitypoolsIdentityDeviceRequestDict",
+    "InboundFederationLambdaType",
+    "InboundFederationLambdaTypeDict",
+    "InitiateAuthRequest",
+    "InitiateAuthRequestDict",
+    "InitiateAuthResponse",
+    "InitiateAuthResponseDict",
+    "InternalErrorException",
+    "InternalErrorExceptionDict",
+    "InternalErrorExceptionError",
+    "InternalErrorExceptionErrorDict",
+    "InternalServerException",
+    "InternalServerExceptionDict",
+    "InternalServerExceptionError",
+    "InternalServerExceptionErrorDict",
+    "InvalidConfigurationException",
+    "InvalidConfigurationExceptionDict",
+    "InvalidConfigurationExceptionError",
+    "InvalidConfigurationExceptionErrorDict",
+    "InvalidEmailRoleAccessPolicyException",
+    "InvalidEmailRoleAccessPolicyExceptionDict",
+    "InvalidEmailRoleAccessPolicyExceptionError",
+    "InvalidEmailRoleAccessPolicyExceptionErrorDict",
+    "InvalidLambdaFunctionOutputException",
+    "InvalidLambdaFunctionOutputExceptionDict",
+    "InvalidLambdaFunctionOutputExceptionError",
+    "InvalidLambdaFunctionOutputExceptionErrorDict",
+    "InvalidLambdaResponseException",
+    "InvalidLambdaResponseExceptionDict",
+    "InvalidLambdaResponseExceptionError",
+    "InvalidLambdaResponseExceptionErrorDict",
+    "InvalidOAuthFlowException",
+    "InvalidOAuthFlowExceptionDict",
+    "InvalidOAuthFlowExceptionError",
+    "InvalidOAuthFlowExceptionErrorDict",
+    "InvalidParameterException",
+    "InvalidParameterExceptionDict",
+    "InvalidParameterExceptionError",
+    "InvalidParameterExceptionErrorDict",
+    "IssuerConfigurationType",
+    "IssuerConfigurationTypeDict",
+    "KeyConfigurationType",
+    "KeyConfigurationTypeDict",
+    "LambdaConfigType",
+    "LambdaConfigTypeDict",
+    "LambdaThrottledException",
+    "LambdaThrottledExceptionDict",
+    "LambdaThrottledExceptionError",
+    "LambdaThrottledExceptionErrorDict",
+    "LimitDefinitionType",
+    "LimitDefinitionTypeDict",
+    "LimitType",
+    "LimitTypeDict",
+    "ListDatasetsResponse",
+    "ListDatasetsResponseDict",
+    "ListDevicesRequest",
+    "ListDevicesRequestDict",
+    "ListDevicesResponse",
+    "ListDevicesResponseDict",
+    "ListGroupsRequest",
+    "ListGroupsRequestDict",
+    "ListGroupsResponse",
+    "ListGroupsResponseDict",
+    "ListIdentitiesInput",
+    "ListIdentitiesInputDict",
+    "ListIdentitiesResponse",
+    "ListIdentitiesResponseDict",
+    "ListIdentityPoolUsageResponse",
+    "ListIdentityPoolUsageResponseDict",
+    "ListIdentityPoolsInput",
+    "ListIdentityPoolsInputDict",
+    "ListIdentityPoolsResponse",
+    "ListIdentityPoolsResponseDict",
+    "ListIdentityProvidersRequest",
+    "ListIdentityProvidersRequestDict",
+    "ListIdentityProvidersResponse",
+    "ListIdentityProvidersResponseDict",
+    "ListRecordsResponse",
+    "ListRecordsResponseDict",
+    "ListResourceServersRequest",
+    "ListResourceServersRequestDict",
+    "ListResourceServersResponse",
+    "ListResourceServersResponseDict",
+    "ListTagsForResourceRequest",
+    "ListTagsForResourceRequestDict",
+    "ListTagsForResourceResponse",
+    "ListTagsForResourceResponseDict",
+    "ListTermsRequest",
+    "ListTermsRequestDict",
+    "ListTermsResponse",
+    "ListTermsResponseDict",
+    "ListUserImportJobsRequest",
+    "ListUserImportJobsRequestDict",
+    "ListUserImportJobsResponse",
+    "ListUserImportJobsResponseDict",
+    "ListUserPoolClientSecretsRequest",
+    "ListUserPoolClientSecretsRequestDict",
+    "ListUserPoolClientSecretsResponse",
+    "ListUserPoolClientSecretsResponseDict",
+    "ListUserPoolClientsRequest",
+    "ListUserPoolClientsRequestDict",
+    "ListUserPoolClientsResponse",
+    "ListUserPoolClientsResponseDict",
+    "ListUserPoolReplicasRequest",
+    "ListUserPoolReplicasRequestDict",
+    "ListUserPoolReplicasResponse",
+    "ListUserPoolReplicasResponseDict",
+    "ListUserPoolsRequest",
+    "ListUserPoolsRequestDict",
+    "ListUserPoolsResponse",
+    "ListUserPoolsResponseDict",
+    "ListUserSessionsRequest",
+    "ListUserSessionsRequestDict",
+    "ListUserSessionsResponse",
+    "ListUserSessionsResponseDict",
+    "ListUsersInGroupRequest",
+    "ListUsersInGroupRequestDict",
+    "ListUsersInGroupResponse",
+    "ListUsersInGroupResponseDict",
+    "ListUsersRequest",
+    "ListUsersRequestDict",
+    "ListUsersResponse",
+    "ListUsersResponseDict",
+    "ListWebAuthnCredentialsRequest",
+    "ListWebAuthnCredentialsRequestDict",
+    "ListWebAuthnCredentialsResponse",
+    "ListWebAuthnCredentialsResponseDict",
+    "LogConfigurationType",
+    "LogConfigurationTypeDict",
+    "LogDeliveryConfigurationType",
+    "LogDeliveryConfigurationTypeDict",
+    "LookupDeveloperIdentityInput",
+    "LookupDeveloperIdentityInputDict",
+    "LookupDeveloperIdentityResponse",
+    "LookupDeveloperIdentityResponseDict",
+    "ManagedLoginBrandingType",
+    "ManagedLoginBrandingTypeDict",
+    "MappingRule",
+    "MappingRuleDict",
+    "MergeDeveloperIdentitiesInput",
+    "MergeDeveloperIdentitiesInputDict",
+    "MergeDeveloperIdentitiesResponse",
+    "MergeDeveloperIdentitiesResponseDict",
+    "MessageTemplateType",
+    "MessageTemplateTypeDict",
+    "MfaOptionType",
+    "MfaOptionTypeDict",
+    "NewDeviceMetadataType",
+    "NewDeviceMetadataTypeDict",
+    "NotAuthorizedException",
+    "NotAuthorizedExceptionDict",
+    "NotAuthorizedExceptionError",
+    "NotAuthorizedExceptionErrorDict",
+    "NotifyConfigurationType",
+    "NotifyConfigurationTypeDict",
+    "NotifyEmailType",
+    "NotifyEmailTypeDict",
+    "NumberAttributeConstraintsType",
+    "NumberAttributeConstraintsTypeDict",
+    "PasswordPolicyType",
+    "PasswordPolicyTypeDict",
+    "PreTokenGenerationVersionConfigType",
+    "PreTokenGenerationVersionConfigTypeDict",
+    "ProviderDescription",
+    "ProviderDescriptionDict",
+    "ProviderUserIdentifierType",
+    "ProviderUserIdentifierTypeDict",
+    "PushSync",
+    "PushSyncDict",
+    "Record",
+    "RecordDict",
+    "RecordPatch",
+    "RecordPatchDict",
+    "RecoveryOptionType",
+    "RecoveryOptionTypeDict",
+    "RefreshTokenRotationType",
+    "RefreshTokenRotationTypeDict",
+    "RegisterDeviceResponse",
+    "RegisterDeviceResponseDict",
+    "ResendConfirmationCodeRequest",
+    "ResendConfirmationCodeRequestDict",
+    "ResendConfirmationCodeResponse",
+    "ResendConfirmationCodeResponseDict",
+    "ResourceConflictException",
+    "ResourceConflictExceptionDict",
+    "ResourceConflictExceptionError",
+    "ResourceConflictExceptionErrorDict",
+    "ResourceNotFoundException",
+    "ResourceNotFoundExceptionDict",
+    "ResourceNotFoundExceptionError",
+    "ResourceNotFoundExceptionErrorDict",
+    "ResourceServerScopeType",
+    "ResourceServerScopeTypeDict",
+    "ResourceServerType",
+    "ResourceServerTypeDict",
+    "RespondToAuthChallengeRequest",
+    "RespondToAuthChallengeRequestDict",
+    "RespondToAuthChallengeResponse",
+    "RespondToAuthChallengeResponseDict",
+    "RevokeTokenRequest",
+    "RevokeTokenRequestDict",
+    "RevokeUserSessionRequest",
+    "RevokeUserSessionRequestDict",
+    "RiskConfigurationType",
+    "RiskConfigurationTypeDict",
+    "RiskExceptionConfigurationType",
+    "RiskExceptionConfigurationTypeDict",
+    "RoleMapping",
+    "RoleMappingDict",
+    "RoutingType",
+    "RoutingTypeDict",
+    "RulesConfigurationType",
+    "RulesConfigurationTypeDict",
+    "S3ConfigurationType",
+    "S3ConfigurationTypeDict",
+    "SchemaAttributeType",
+    "SchemaAttributeTypeDict",
+    "SessionDescriptionType",
+    "SessionDescriptionTypeDict",
+    "SessionLocationType",
+    "SessionLocationTypeDict",
+    "SetIdentityPoolConfigurationResponse",
+    "SetIdentityPoolConfigurationResponseDict",
+    "SetIdentityPoolRolesInput",
+    "SetIdentityPoolRolesInputDict",
+    "SetLogDeliveryConfigurationRequest",
+    "SetLogDeliveryConfigurationRequestDict",
+    "SetLogDeliveryConfigurationResponse",
+    "SetLogDeliveryConfigurationResponseDict",
+    "SetPrincipalTagAttributeMapInput",
+    "SetPrincipalTagAttributeMapInputDict",
+    "SetPrincipalTagAttributeMapResponse",
+    "SetPrincipalTagAttributeMapResponseDict",
+    "SetRiskConfigurationRequest",
+    "SetRiskConfigurationRequestDict",
+    "SetRiskConfigurationResponse",
+    "SetRiskConfigurationResponseDict",
+    "SetUiCustomizationRequest",
+    "SetUiCustomizationRequestDict",
+    "SetUiCustomizationResponse",
+    "SetUiCustomizationResponseDict",
+    "SetUserMfaPreferenceRequest",
+    "SetUserMfaPreferenceRequestDict",
+    "SetUserPoolClientSessionConfigurationRequest",
+    "SetUserPoolClientSessionConfigurationRequestDict",
+    "SetUserPoolClientSessionConfigurationResponse",
+    "SetUserPoolClientSessionConfigurationResponseDict",
+    "SetUserPoolMfaConfigRequest",
+    "SetUserPoolMfaConfigRequestDict",
+    "SetUserPoolMfaConfigResponse",
+    "SetUserPoolMfaConfigResponseDict",
+    "SetUserPoolSessionConfigurationRequest",
+    "SetUserPoolSessionConfigurationRequestDict",
+    "SetUserPoolSessionConfigurationResponse",
+    "SetUserPoolSessionConfigurationResponseDict",
+    "SetUserSettingsRequest",
+    "SetUserSettingsRequestDict",
+    "SignInPolicyType",
+    "SignInPolicyTypeDict",
+    "SignUpRequest",
+    "SignUpRequestDict",
+    "SignUpResponse",
+    "SignUpResponseDict",
+    "SmsConfigurationType",
+    "SmsConfigurationTypeDict",
+    "SmsMfaConfigType",
+    "SmsMfaConfigTypeDict",
+    "SmsMfaSettingsType",
+    "SmsMfaSettingsTypeDict",
+    "SoftwareTokenMfaConfigType",
+    "SoftwareTokenMfaConfigTypeDict",
+    "SoftwareTokenMfaSettingsType",
+    "SoftwareTokenMfaSettingsTypeDict",
+    "StartUserImportJobRequest",
+    "StartUserImportJobRequestDict",
+    "StartUserImportJobResponse",
+    "StartUserImportJobResponseDict",
+    "StartWebAuthnRegistrationRequest",
+    "StartWebAuthnRegistrationRequestDict",
+    "StartWebAuthnRegistrationResponse",
+    "StartWebAuthnRegistrationResponseDict",
+    "StopUserImportJobRequest",
+    "StopUserImportJobRequestDict",
+    "StopUserImportJobResponse",
+    "StopUserImportJobResponseDict",
+    "StringAttributeConstraintsType",
+    "StringAttributeConstraintsTypeDict",
+    "TagResourceRequest",
+    "TagResourceRequestDict",
+    "TermsDescriptionType",
+    "TermsDescriptionTypeDict",
+    "TermsType",
+    "TermsTypeDict",
+    "TokenValidityUnitsType",
+    "TokenValidityUnitsTypeDict",
+    "TooManyRequestsException",
+    "TooManyRequestsExceptionDict",
+    "TooManyRequestsExceptionError",
+    "TooManyRequestsExceptionErrorDict",
+    "UiCustomizationType",
+    "UiCustomizationTypeDict",
+    "UnauthorizedException",
+    "UnauthorizedExceptionDict",
+    "UnauthorizedExceptionError",
+    "UnauthorizedExceptionErrorDict",
+    "UnlinkDeveloperIdentityInput",
+    "UnlinkDeveloperIdentityInputDict",
+    "UnlinkIdentityInput",
+    "UnlinkIdentityInputDict",
+    "UnprocessedIdentityId",
+    "UnprocessedIdentityIdDict",
+    "UntagResourceRequest",
+    "UntagResourceRequestDict",
+    "UpdateAuthEventFeedbackRequest",
+    "UpdateAuthEventFeedbackRequestDict",
+    "UpdateDeviceStatusRequest",
+    "UpdateDeviceStatusRequestDict",
+    "UpdateGroupRequest",
+    "UpdateGroupRequestDict",
+    "UpdateGroupResponse",
+    "UpdateGroupResponseDict",
+    "UpdateIdentityProviderRequest",
+    "UpdateIdentityProviderRequestDict",
+    "UpdateIdentityProviderResponse",
+    "UpdateIdentityProviderResponseDict",
+    "UpdateManagedLoginBrandingRequest",
+    "UpdateManagedLoginBrandingRequestDict",
+    "UpdateManagedLoginBrandingResponse",
+    "UpdateManagedLoginBrandingResponseDict",
+    "UpdateProvisionedLimitRequest",
+    "UpdateProvisionedLimitRequestDict",
+    "UpdateProvisionedLimitResponse",
+    "UpdateProvisionedLimitResponseDict",
+    "UpdateRecordsResponse",
+    "UpdateRecordsResponseDict",
+    "UpdateResourceServerRequest",
+    "UpdateResourceServerRequestDict",
+    "UpdateResourceServerResponse",
+    "UpdateResourceServerResponseDict",
+    "UpdateTermsRequest",
+    "UpdateTermsRequestDict",
+    "UpdateTermsResponse",
+    "UpdateTermsResponseDict",
+    "UpdateUserAttributesRequest",
+    "UpdateUserAttributesRequestDict",
+    "UpdateUserAttributesResponse",
+    "UpdateUserAttributesResponseDict",
+    "UpdateUserPoolClientRequest",
+    "UpdateUserPoolClientRequestDict",
+    "UpdateUserPoolClientResponse",
+    "UpdateUserPoolClientResponseDict",
+    "UpdateUserPoolDomainRequest",
+    "UpdateUserPoolDomainRequestDict",
+    "UpdateUserPoolDomainResponse",
+    "UpdateUserPoolDomainResponseDict",
+    "UpdateUserPoolReplicaRequest",
+    "UpdateUserPoolReplicaRequestDict",
+    "UpdateUserPoolReplicaResponse",
+    "UpdateUserPoolReplicaResponseDict",
+    "UpdateUserPoolRequest",
+    "UpdateUserPoolRequestDict",
+    "UserAttributeUpdateSettingsType",
+    "UserAttributeUpdateSettingsTypeDict",
+    "UserContextDataType",
+    "UserContextDataTypeDict",
+    "UserImportJobType",
+    "UserImportJobTypeDict",
+    "UserPoolAddOnsType",
+    "UserPoolAddOnsTypeDict",
+    "UserPoolClientDescription",
+    "UserPoolClientDescriptionDict",
+    "UserPoolClientType",
+    "UserPoolClientTypeDict",
+    "UserPoolDescriptionType",
+    "UserPoolDescriptionTypeDict",
+    "UserPoolPolicyType",
+    "UserPoolPolicyTypeDict",
+    "UserPoolReplicaType",
+    "UserPoolReplicaTypeDict",
+    "UserPoolTokenSessionConfigType",
+    "UserPoolTokenSessionConfigTypeDict",
+    "UserPoolType",
+    "UserPoolTypeDict",
+    "UserType",
+    "UserTypeDict",
+    "UsernameConfigurationType",
+    "UsernameConfigurationTypeDict",
+    "VerificationMessageTemplateType",
+    "VerificationMessageTemplateTypeDict",
+    "VerifySoftwareTokenRequest",
+    "VerifySoftwareTokenRequestDict",
+    "VerifySoftwareTokenResponse",
+    "VerifySoftwareTokenResponseDict",
+    "VerifyUserAttributeRequest",
+    "VerifyUserAttributeRequestDict",
+    "WebAuthnConfigurationType",
+    "WebAuthnConfigurationTypeDict",
+    "WebAuthnCredentialDescription",
+    "WebAuthnCredentialDescriptionDict",
+    "WebAuthnMfaSettingsType",
+    "WebAuthnMfaSettingsTypeDict",
+]
